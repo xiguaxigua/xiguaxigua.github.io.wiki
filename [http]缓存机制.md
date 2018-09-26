@@ -2,8 +2,6 @@
 
 ### 强制缓存
 
-![](https://dn-quietcoder.qbox.me/23627C7B57624EF2A6768D05376D2D77.jpeg)
-
 #### Expires
 
 Expires的值为服务端返回的到期时间，即下一次请求时，请求时间小于服务端返回的到期时间，直接使用缓存数据。
@@ -21,8 +19,6 @@ Expires的值为服务端返回的到期时间，即下一次请求时，请求�
 > 同时设置以 Cache-Control 为准。
 
 ### 对比缓存
-
-![](https://dn-quietcoder.qbox.me/546B58C2DE44483DA119A124961DFE4F.jpeg)
 
 #### Last-Modified / If-Modified-Since
 
