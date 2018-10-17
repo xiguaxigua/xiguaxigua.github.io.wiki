@@ -1,0 +1,2 @@
+- 将图片放到图集中, 并勾选 'premultiply alpha'
+- 将图集中的图添加好之后，设置 'Src Blend Factor' 为 SRC
