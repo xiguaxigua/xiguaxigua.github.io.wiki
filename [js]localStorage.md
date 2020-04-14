@@ -28,3 +28,6 @@ export function setStore (key, value) {
 }
 
 ```
+
+备注：
+- 上面这种方式未从根本上解决循环引用的问题，只是吞掉了报错，如果需要解决的话，可以使用 [JSON.cycle](https://github.com/douglascrockford/JSON-js/blob/master/cycle.js) 来处理
