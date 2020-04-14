@@ -2,6 +2,7 @@ localStorage 本身存在一些问题：
 - 存储大小受限，一般是 5M
 - 域名级存储，key 覆盖时不容易被感知
 - safari 隐身模式下无法使用
+
 同时，localStorage 中只能存字符串，一般我们在使用的时候都会使用 `JSON.stringify/parse` 做一次转化，这又增加了一种可能的问题：
 - JSON.stringify 处理循环引用的对象时会报错
 
