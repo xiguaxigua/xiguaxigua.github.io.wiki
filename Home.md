@@ -5,6 +5,7 @@
 - [[js]localStorage](../[js]localStorage)
 - [[js]内存泄漏](../[js]内存泄漏)
 - [[js]JSON.stringify](../[js]JSON.stringify)
+- [[js]工具函数](../[js]工具函数)
 
 # react
 
