@@ -5,7 +5,7 @@
 - [[js]localStorage](../[js]localStorage)
 - [[js]内存泄漏](../[js]内存泄漏)
 - [[js]JSON.stringify](../[js]JSON.stringify)
-- [[js]工具函数](../[js]工具函数)
+- [[js]工具函数](https://github.com/xiguaxigua/xiguaxigua.github.io/wiki/%5Bjs%5D%E5%B7%A5%E5%85%B7%E5%87%BD%E6%95%B0)
 
 # react
 
