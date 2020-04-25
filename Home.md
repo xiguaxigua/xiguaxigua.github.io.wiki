@@ -19,6 +19,7 @@
 # http
 
 - [[http]缓存机制](../[http]缓存机制)
+- [[http]after-url](../[http]after-url)
 
 # cocos2d
 
